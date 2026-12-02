@@ -1,9 +1,9 @@
 class OpenlegacyCli < Formula
   desc "Digitize Your Legacy With OpenLegacy's Hub"
   homepage "https://github.com/openlegacy/openlegacy-cli"
-  url "https://ol-public-artifacts.s3.amazonaws.com/openlegacy-cli/3.0.36.1/linux-macos/openlegacy-cli.zip"
-  version "3.0.36.1"
-  sha256 "76ca200019f99a86962a018e19030710f83e3cb322d33b66e5c7e57484ff846f"
+  url "https://ol-public-artifacts.s3.amazonaws.com/openlegacy-cli/3.0.37/linux-macos/openlegacy-cli.zip"
+  version "3.0.37"
+  sha256 "4ff3085ef036026199760029569d765c47294004c149a7aa660fa24bf1e9f374"
 
   def colorize(text, color_code)
     "\e[#{color_code}m#{text}\e[0m"
