@@ -3,7 +3,7 @@ class OpenlegacyCliAlpha < Formula
   homepage "https://github.com/openlegacy/openlegacy-cli"
   url "https://ol-public-artifacts.s3.amazonaws.com/openlegacy-cli/alpha/linux-macos/openlegacy-cli.zip"
   version "alpha"
-  sha256 "dfe6bdbe86539f5303a29caa7173698af8f6b57dcbd628d6087f2065e73784f5"
+  sha256 "a69b0b710de5ab11351b708e47d92439fe216a87fea96ea44fa71b40c728b2c8"
 
   def colorize(text, color_code)
     "\e[#{color_code}m#{text}\e[0m"
